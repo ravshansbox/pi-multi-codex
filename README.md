@@ -26,3 +26,7 @@ Set `MULTI_CODEX_DEBUG=1` to print debug logs to stderr.
 npm install
 npm run check
 ```
+
+## Releases
+
+A push to `main` that passes the release checks creates a release, even for docs or CI changes. Features and breaking changes keep their usual version bumps; other changes get a patch release. Rapid pushes can be combined into one release.
