@@ -23,8 +23,8 @@ Set `MULTI_CODEX_DEBUG=1` to print debug logs to stderr.
 ## Development
 
 ```bash
-npm install
-npm run check
+pnpm install
+pnpm run check
 ```
 
 ## Releases
